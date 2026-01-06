@@ -1,0 +1,19 @@
+.chat-container{
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar{
+    flex:1;
+    background: plum;
+}
+
+.chat-window{
+    flex:3;
+    background: bisque;
+}
+
+.message-container{
+    display: flex;
+    flex-direction: column;
+}
